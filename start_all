@@ -1,0 +1,8 @@
+#!/bin/bash
+echo "🔄 Menyalakan semua service..."
+brew services start mysql
+sudo brew services start httpd
+brew services start php
+echo "✅ Semua service berhasil dijalankan."
+echo "bersiap menuju ke localhost..."
+open http://localhost:8080/phpmyadmin/index.php

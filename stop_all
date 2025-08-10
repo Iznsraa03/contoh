@@ -1,0 +1,6 @@
+#!/bin/bash
+echo "🛑 Mematikan semua service..."
+brew services stop mysql
+sudo brew services stop httpd
+brew services stop php
+echo "✅ Semua service berhasil dimatikan."
